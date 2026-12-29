@@ -7,8 +7,9 @@
   "gitProvider": "github",
   "github_owner": "",
   "github_repo": "My-DSA-Life",
+  "manual_enabled": false,
   "ollama_enabled": false,
   "openai_enabled": false,
   "openrouter_enabled": false,
-  "__syncedAt": "2026-12-29T07:06:39.925Z"
+  "__syncedAt": "2026-12-29T07:29:47.934Z"
 }

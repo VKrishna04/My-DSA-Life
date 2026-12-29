@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "label": "solved",
+  "label": "by difficulty",
   "message": "178 easy · 132 medium · 11 hard",
   "color": "f59e0b",
   "cacheSeconds": 300

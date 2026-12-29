@@ -4,7 +4,7 @@
   <img src="http://dsa.vkrishna04.me/badges/card.svg?v=5650-0-323-2026-12-29" alt="Streak card" width="420">
 </picture>
 
-![Streak](http://dsa.vkrishna04.me/badges/streak.svg?v=5650-0-323-2026-12-29) ![Points](http://dsa.vkrishna04.me/badges/points.svg?v=5650-0-323-2026-12-29) ![Level](http://dsa.vkrishna04.me/badges/level.svg?v=5650-0-323-2026-12-29) ![Solved by difficulty](http://dsa.vkrishna04.me/badges/difficulty.svg?v=5650-0-323-2026-12-29) ![Freezes](http://dsa.vkrishna04.me/badges/freezes.svg?v=5650-0-323-2026-12-29)
+![Streak](http://dsa.vkrishna04.me/badges/streak.svg?v=5650-0-323-2026-12-29) ![Points](http://dsa.vkrishna04.me/badges/points.svg?v=5650-0-323-2026-12-29) ![Level](http://dsa.vkrishna04.me/badges/level.svg?v=5650-0-323-2026-12-29) ![Freezes](http://dsa.vkrishna04.me/badges/freezes.svg?v=5650-0-323-2026-12-29)
 
 🩸 First Blood · 🔟 Ten Down · 💯 Century · 🗣️ Polyglot · 🎯 Well Rounded · ⚡ Double Day · ⭐ Engineer · 🔍 Second Opinion · 📝 Peer Reviewed
 <!-- codeledger:gamification:end -->
@@ -17,11 +17,15 @@
 
 # VKrishna04's DSA Solutions
 
-[![Solutions](https://img.shields.io/badge/Solutions-323-06b6d4?style=flat-square&logo=github)](http://dsa.vkrishna04.me/)  [![Easy](https://img.shields.io/badge/Easy-178-22c55e?style=flat-square)](http://dsa.vkrishna04.me/)  [![Medium](https://img.shields.io/badge/Medium-132-f59e0b?style=flat-square)](http://dsa.vkrishna04.me/)  [![Hard](https://img.shields.io/badge/Hard-11-ef4444?style=flat-square)](http://dsa.vkrishna04.me/)  [![Languages](https://img.shields.io/badge/Languages-11-8b5cf6?style=flat-square)](http://dsa.vkrishna04.me/)  [![Platforms](https://img.shields.io/badge/Platforms-2-64748b?style=flat-square)](http://dsa.vkrishna04.me/)
+[![Solutions](https://img.shields.io/badge/Solutions-323-06b6d4?style=flat-square)](http://dsa.vkrishna04.me/) [![Easy](https://img.shields.io/badge/Easy-178-22c55e?style=flat-square)](http://dsa.vkrishna04.me/) [![Medium](https://img.shields.io/badge/Medium-132-f59e0b?style=flat-square)](http://dsa.vkrishna04.me/) [![Hard](https://img.shields.io/badge/Hard-11-ef4444?style=flat-square)](http://dsa.vkrishna04.me/) [![Languages](https://img.shields.io/badge/Languages-11-14b8a6?style=flat-square)](http://dsa.vkrishna04.me/) [![Platforms](https://img.shields.io/badge/Platforms-2-6366f1?style=flat-square)](http://dsa.vkrishna04.me/)
+
+<!-- codeledger:gamification:start -->
+<!-- codeledger:gamification:end -->
 
 > Automatically tracked by [CodeLedger](https://codeledger.vkrishna04.me) — every problem solved, committed to Git.
 
 **[View Live Dashboard →](http://dsa.vkrishna04.me/)**
+
 *Last updated: Dec 29, 2026*
 
 [![CodeLedger](https://raw.githubusercontent.com/Life-Experimentalist/Code-Ledger/refs/heads/main/src/assets/images/social%20preview.png)](http://dsa.vkrishna04.me/)
@@ -31,10 +35,6 @@
 ---
 
 ## Stats
-
-| Total | Easy | Medium | Hard |
-|:-----:|:----:|:------:|:----:|
-| **323** | 178 | 132 | 11 |
 
 **By Platform:** leetcode (268) · geeksforgeeks (55)
 
@@ -100,6 +100,7 @@ Built with [CodeLedger](https://codeledger.vkrishna04.me) · [⭐ Star the exten
 </div>
 
 <!-- CODELEDGER_AUTO_GENERATED_END -->
+
 
 
 More projects: https://vkrishna04.me/projects
