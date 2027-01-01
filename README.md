@@ -1,10 +1,10 @@
 <!-- codeledger:gamification:start -->
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="http://dsa.vkrishna04.me/badges/card-light.svg?v=5650-0-323-2026-12-31">
-  <img src="http://dsa.vkrishna04.me/badges/card.svg?v=5650-0-323-2026-12-31" alt="Streak card" width="420">
+  <source media="(prefers-color-scheme: light)" srcset="http://dsa.vkrishna04.me/badges/card-light.svg?v=5650-0-323-2027-01-01">
+  <img src="http://dsa.vkrishna04.me/badges/card.svg?v=5650-0-323-2027-01-01" alt="Streak card" width="420">
 </picture>
 
-![Streak](http://dsa.vkrishna04.me/badges/streak.svg?v=5650-0-323-2026-12-31) ![Points](http://dsa.vkrishna04.me/badges/points.svg?v=5650-0-323-2026-12-31) ![Level](http://dsa.vkrishna04.me/badges/level.svg?v=5650-0-323-2026-12-31) ![Freezes](http://dsa.vkrishna04.me/badges/freezes.svg?v=5650-0-323-2026-12-31)
+![Streak](http://dsa.vkrishna04.me/badges/streak.svg?v=5650-0-323-2027-01-01) ![Points](http://dsa.vkrishna04.me/badges/points.svg?v=5650-0-323-2027-01-01) ![Level](http://dsa.vkrishna04.me/badges/level.svg?v=5650-0-323-2027-01-01) ![Freezes](http://dsa.vkrishna04.me/badges/freezes.svg?v=5650-0-323-2027-01-01)
 
 🩸 First Blood · 🔟 Ten Down · 💯 Century · 🗣️ Polyglot · 🎯 Well Rounded · ⚡ Double Day · ⭐ Engineer · 🔍 Second Opinion · 📝 Peer Reviewed
 <!-- codeledger:gamification:end -->
